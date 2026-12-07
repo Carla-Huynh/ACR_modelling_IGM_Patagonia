@@ -1,0 +1,2 @@
+These scripts contained in each of these experiment folders contain the code required to create all of the simulation folders ready to run each experiment.
+They are named in numerical order corresponding to the order in which the scripts should be run

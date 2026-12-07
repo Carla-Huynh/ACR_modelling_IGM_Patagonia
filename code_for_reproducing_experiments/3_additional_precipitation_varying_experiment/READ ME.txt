@@ -1,0 +1,3 @@
+Before running this experiment, use the 'simulation_scores.csv' files to identify the top-10 scoring simulations from the transient ACR experiment. Save these 10 simulation folders into a new directory for the precipitation-varying experiment.
+This experiment runs 10 additional simulations for each of these 10 top-scoring simulations, with the precipitation after 13ka being reduced to 50-95% (in 5% intervals) of the pre-13 ka value.
+'1_create_precip_varying_sim_folders' creates 100 new simulation folders from the top-10 scoring transient ACR experiment ready to run this experiment.

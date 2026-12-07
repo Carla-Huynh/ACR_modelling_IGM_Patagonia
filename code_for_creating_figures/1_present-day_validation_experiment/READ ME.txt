@@ -1,0 +1,2 @@
+3_modern_vel_smb_scoring: This script generates the output scores for each simulation, enables plotting the results of individual simulations (Figure 5 in main text), plotting all 128 simulations in one figure (Figure S4 in the supplementary materials) and creates scatter plots of each input parameter against the output score, as shown in Figure 6a in the main text.
+4_sobol_analysis_modern: This script conducts the sobol analysis on the present-day validation experiment results and creates Figure 6b from the main text.
